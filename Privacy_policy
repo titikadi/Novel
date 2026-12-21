@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kebijakan Privasi - Al-Quran KUPRO</title>
+</head>
+<body>
+<h1>Kebijakan Privasi Al-Quran KUPRO</h1>
+<p>Terakhir diperbarui: 21 Desember 2026</p>
+<p>Aplikasi <b>Al-Quran KUPRO</b> (com.alquran.kupro) menghargai privasi pengguna.</p>
+
+<h2>1. Data yang Kami Kumpulkan</h2>
+<p>Kami TIDAK mengumpulkan, TIDAK menyimpan, dan TIDAK membagikan data pribadi seperti nama, email, nomor HP, foto, atau kontak Anda.</p>
+<p>Aplikasi ini tidak mewajibkan login atau membuat akun.</p>
+
+<h2>2. Izin Lokasi</h2>
+<p>Aplikasi meminta izin Lokasi (GPS) HANYA untuk:</p>
+<ul>
+<li>Menentukan arah Kiblat yang akurat</li>
+<li>Menentukan Jadwal Sholat sesuai kota Anda (Pekanbaru / kota lainnya)</li>
+</ul>
+<p>Data lokasi HANYA diproses di dalam HP Anda dan TIDAK dikirim ke server kami.</p>
+
+<h2>3. Izin Internet</h2>
+<p>Koneksi internet digunakan HANYA untuk:</p>
+<ul>
+<li>Memuat teks Al-Quran, terjemahan, dan audio</li>
+<li>Memeriksa pembaruan versi aplikasi dari Github</li>
+</ul>
+
+<h2>4. Iklan dan Pihak Ketiga</h2>
+<p>Aplikasi ini TIDAK menampilkan iklan dari pihak ketiga dan TIDAK menggunakan pelacak (tracker) untuk iklan.</p>
+
+<h2>5. Data Anak</h2>
+<p>Aplikasi ini aman untuk semua umur dan tidak mengumpulkan data anak-anak.</p>
+
+<h2>6. Perubahan Kebijakan</h2>
+<p>Jika ada perubahan, kami akan memperbarui halaman ini.</p>
+
+<h2>7. Hubungi Kami</h2>
+<p>Jika ada pertanyaan, hubungi kami melalui halaman Github kami.</p>
+<p>Email: alqurankupro@gmail.com</p>
+</body>
+</html>
